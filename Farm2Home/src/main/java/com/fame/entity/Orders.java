@@ -6,6 +6,8 @@ import java.util.List;
 import com.fame.enums.OrderStatus;
 
 import jakarta.persistence.Entity;
+import jakarta.persistence.EnumType;
+import jakarta.persistence.Enumerated;
 import jakarta.persistence.GeneratedValue;
 import jakarta.persistence.GenerationType;
 import jakarta.persistence.Id;
@@ -36,6 +38,7 @@ public class Orders {
 	
 	private Double total;
 	
+	@Enumerated(EnumType.STRING)
 	private OrderStatus status;
 	
 	
